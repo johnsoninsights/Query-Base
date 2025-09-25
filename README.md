@@ -2,6 +2,10 @@
 
 **Query Base** is a sample support page built as part of my personal portfolio to showcase front-end development skills. This project demonstrates my ability to create responsive layouts, intuitive user interfaces, and clean design using modern HTML and CSS techniques.
 
+## Live Link 
+
+https://johnsoninsights.github.io/Query-Base/
+
 ## ✨ Features
 
 - Responsive layout using **Flexbox**
